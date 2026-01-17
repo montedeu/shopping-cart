@@ -1,0 +1,69 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`RootLayout Component > matches snapshot 1`] = `
+<div>
+  <div
+    class="_layout_36fb24"
+  >
+    <nav
+      class="_navbar_36fb24"
+    >
+      <div
+        class="_navContainer_0af9d2"
+      >
+        <a
+          class="_link_0af9d2 "
+          data-discover="true"
+          href="/"
+        >
+          Home
+        </a>
+        <a
+          class="_link_0af9d2 "
+          data-discover="true"
+          href="/store"
+        >
+          Store
+        </a>
+        <a
+          aria-current="page"
+          class="_link_0af9d2 _active_0af9d2"
+          data-discover="true"
+          href="/cart"
+        >
+          Cart
+        </a>
+      </div>
+    </nav>
+    <main
+      class="_mainContent_36fb24"
+    >
+      <div
+        class="_container_af8ffa"
+      >
+        <h1
+          class="_title_af8ffa"
+        >
+          Your Cart
+        </h1>
+        <div
+          class="_emptyCart_af8ffa"
+        >
+          <p
+            class="_emptyMessage_af8ffa"
+          >
+            Your cart is empty.
+          </p>
+          <a
+            class="_shopLink_af8ffa"
+            data-discover="true"
+            href="/store"
+          >
+            Start Shopping
+          </a>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+`;

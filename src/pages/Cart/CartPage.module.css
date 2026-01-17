@@ -1,0 +1,149 @@
+.container {
+    padding: 1rem 0;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 2rem;
+}
+
+.emptyCart {
+    text-align: center;
+    padding: 4rem;
+    color: var(--text-secondary);
+}
+
+.emptyMessage {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.shopLink {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--primary-600);
+    color: white;
+    text-decoration: none;
+    border-radius: var(--radius);
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.shopLink:hover {
+    background-color: var(--primary-700);
+}
+
+.cartList {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.cartItem {
+    display: flex;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    background-color: white;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    align-items: center;
+}
+
+.itemImage {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.itemDetails {
+    flex: 1;
+}
+
+.itemName {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+}
+
+.itemPrice {
+    color: var(--text-secondary);
+}
+
+.quantityControls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.qtyBtn {
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    color: var(--text-primary);
+    transition: all 0.2s;
+}
+
+.qtyBtn:hover {
+    background-color: var(--slate-100);
+    border-color: var(--slate-300);
+}
+
+.qtyValue {
+    font-weight: 600;
+    min-width: 1.5rem;
+    text-align: center;
+}
+
+.removeBtn {
+    color: var(--error);
+    font-size: 0.875rem;
+    font-weight: 500;
+    padding: 0.5rem;
+    opacity: 0.8;
+}
+
+.removeBtn:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+.summary {
+    margin-top: 2rem;
+    padding: 2rem;
+    background-color: var(--slate-50);
+    border-radius: var(--radius);
+    border: 1px solid var(--border-color);
+}
+
+.summaryRow {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--text-primary);
+}
+
+.checkoutBtn {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--primary-600);
+    color: white;
+    font-size: 1.125rem;
+    font-weight: 600;
+    border-radius: var(--radius);
+    transition: background-color 0.2s;
+}
+
+.checkoutBtn:hover {
+    background-color: var(--primary-700);
+}
